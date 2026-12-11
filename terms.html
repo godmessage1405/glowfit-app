@@ -17,7 +17,7 @@
         <img src="assets/app_icon.png" alt="GlowFit Logo">
         <span>GlowFit</span>
       </a>
-      <nav>
+      <nav aria-label="Primary Navigation">
         <ul class="nav-links">
           <li><a href="index.html">Home</a></li>
           <li><a href="index.html#features">Features</a></li>
@@ -26,7 +26,23 @@
           <li><a href="terms.html" style="color: var(--primary); font-weight: 700;">Terms</a></li>
         </ul>
       </nav>
-      <a href="index.html#download" class="btn-primary">Download App</a>
+      <div class="nav-actions">
+        <a href="https://play.google.com/store/apps/details?id=com.glowfit.faceyoga" target="_blank" rel="noopener" class="btn-primary btn-nav">Download App</a>
+        <button class="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" onclick="toggleMobileMenu()">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-drawer" id="mobile-drawer">
+      <a href="index.html">Home</a>
+      <a href="index.html#features">Features</a>
+      <a href="index.html#routines">Routines</a>
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="terms.html" class="active">Terms of Service</a>
     </div>
   </header>
 
@@ -120,6 +136,14 @@
     </div>
   </footer>
 
+  <script>
+    function toggleMobileMenu() {
+      const drawer = document.getElementById('mobile-drawer');
+      const btn = document.querySelector('.menu-toggle');
+      const isOpen = drawer.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    }
+  </script>
 </body>
 </html>
 

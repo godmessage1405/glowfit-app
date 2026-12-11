@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>GlowFit: Face Yoga — Sculpt, Tone & Glow Naturally</title>
   <meta name="description" content="Sculpt your jawline, lift your cheeks, and smooth fine lines naturally. 5-minute daily face yoga routines with AI interactive mirror mode and 100% on-device privacy.">
+  <meta name="theme-color" content="#8E5CF7">
   <link rel="icon" type="image/png" href="assets/app_icon.png">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -17,7 +18,7 @@
         <img src="assets/app_icon.png" alt="GlowFit Logo">
         <span>GlowFit</span>
       </a>
-      <nav>
+      <nav aria-label="Primary Navigation">
         <ul class="nav-links">
           <li><a href="#features">Features</a></li>
           <li><a href="#routines">Routines</a></li>
@@ -26,32 +27,49 @@
           <li><a href="privacy-policy.html">Privacy Policy</a></li>
         </ul>
       </nav>
-      <a href="#download" class="btn-primary">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-          <path d="M3.609 1.814L13.793 12 3.61 22.186c-.19.19-.36.19-.51 0-.15-.19-.22-.44-.22-.76V2.576c0-.32.07-.57.22-.76.15-.19.32-.19.51 0zM15.207 13.414l2.586 2.586-11.4 6.57 8.814-9.156zm0-2.828L6.393 1.43l11.4 6.57-2.586 2.586zm1.414 1.414l3.18-1.834c.59-.34.89-.78.89-1.32s-.3-.98-.89-1.32L16.621 12z"/>
-        </svg>
-        Get on Google Play
-      </a>
+      <div class="nav-actions">
+        <a href="https://play.google.com/store/apps/details?id=com.glowfit.faceyoga" target="_blank" rel="noopener" class="btn-primary btn-nav">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M3.609 1.814L13.793 12 3.61 22.186c-.19.19-.36.19-.51 0-.15-.19-.22-.44-.22-.76V2.576c0-.32.07-.57.22-.76.15-.19.32-.19.51 0zM15.207 13.414l2.586 2.586-11.4 6.57 8.814-9.156zm0-2.828L6.393 1.43l11.4 6.57-2.586 2.586zm1.414 1.414l3.18-1.834c.59-.34.89-.78.89-1.32s-.3-.98-.89-1.32L16.621 12z"/>
+          </svg>
+          Download App
+        </a>
+        <button class="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" onclick="toggleMobileMenu()">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-drawer" id="mobile-drawer">
+      <a href="#features" onclick="closeMobileMenu()">Features</a>
+      <a href="#routines" onclick="closeMobileMenu()">Routines</a>
+      <a href="#privacy" onclick="closeMobileMenu()">Privacy</a>
+      <a href="#faq" onclick="closeMobileMenu()">FAQ</a>
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
     </div>
   </header>
 
-  <!-- Hero Section -->
+  <!-- Hero Section (Mobile Above-the-Fold Optimized) -->
   <section class="hero">
     <div class="container hero-grid">
       <div class="hero-content">
         <div class="pill-badge">
-          <span>✨ 100% Natural Facial Fitness & Skin Glow</span>
+          <span>✨ 100% Natural Facial Fitness &amp; Skin Glow</span>
         </div>
         <h1 class="hero-title">
           Sculpt Your Jawline, Lift Cheeks &amp; <span class="gradient-text">Glow Naturally</span>
         </h1>
         <p class="hero-sub">
-          Dermatologist-inspired 5-minute daily face yoga exercises with real-time AI mirror feedback. Tone facial muscles, improve lymphatic drainage, and reduce puffiness — without needles or filters.
+          5-minute daily face yoga routines with live AI mirror coaching. Tone muscles, boost circulation &amp; reduce puffiness naturally.
         </p>
 
         <div class="hero-cta" id="download">
-          <a href="https://play.google.com/store/apps/details?id=com.glowfit.faceyoga" target="_blank" rel="noopener" class="btn-primary" style="padding: 14px 28px; font-size: 1.05rem;">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+          <a href="https://play.google.com/store/apps/details?id=com.glowfit.faceyoga" target="_blank" rel="noopener" class="btn-primary btn-hero">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M3.609 1.814L13.793 12 3.61 22.186c-.19.19-.36.19-.51 0-.15-.19-.22-.44-.22-.76V2.576c0-.32.07-.57.22-.76.15-.19.32-.19.51 0zM15.207 13.414l2.586 2.586-11.4 6.57 8.814-9.156zm0-2.828L6.393 1.43l11.4 6.57-2.586 2.586zm1.414 1.414l3.18-1.834c.59-.34.89-.78.89-1.32s-.3-.98-.89-1.32L16.621 12z"/>
             </svg>
             Download on Google Play
@@ -63,15 +81,15 @@
 
         <div class="trust-badges">
           <div class="trust-item">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
             <span>100% On-Device Privacy</span>
           </div>
           <div class="trust-item">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
             <span>Only 5 Mins/Day</span>
           </div>
           <div class="trust-item">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
             <span>4.8★ Top Rated</span>
           </div>
         </div>
@@ -174,7 +192,7 @@
 
       <div class="routine-cards">
         <div class="routine-card">
-          <img src="assets/course_double_chin.webp" alt="Jawline & Double Chin Routine">
+          <img src="assets/course_double_chin.webp" alt="Jawline &amp; Double Chin Routine" loading="lazy">
           <div class="routine-body">
             <span class="routine-tag">Jawline Focus</span>
             <h4>Double Chin Sculptor</h4>
@@ -183,7 +201,7 @@
         </div>
 
         <div class="routine-card">
-          <img src="assets/course_glow.webp" alt="Ultimate Natural Glow Course">
+          <img src="assets/course_glow.webp" alt="Ultimate Natural Glow Course" loading="lazy">
           <div class="routine-body">
             <span class="routine-tag">Full Face</span>
             <h4>30-Day Natural Glow</h4>
@@ -192,7 +210,7 @@
         </div>
 
         <div class="routine-card">
-          <img src="assets/course_morning.webp" alt="Morning De-Puff Routine">
+          <img src="assets/course_morning.webp" alt="Morning De-Puff Routine" loading="lazy">
           <div class="routine-body">
             <span class="routine-tag">Morning Vitality</span>
             <h4>Morning Radiance &amp; De-Puff</h4>
@@ -201,7 +219,7 @@
         </div>
 
         <div class="routine-card">
-          <img src="assets/course_bedtime.webp" alt="Bedtime Relax Routine">
+          <img src="assets/course_bedtime.webp" alt="Bedtime Relax Routine" loading="lazy">
           <div class="routine-body">
             <span class="routine-tag">Evening Relief</span>
             <h4>Bedtime Tension Release</h4>
@@ -278,14 +296,14 @@
   </section>
 
   <!-- Download Banner -->
-  <section class="container" style="text-align: center; padding: 40px 0 60px;">
-    <div style="background: var(--bg-card); border-radius: var(--radius-lg); padding: 50px 30px; border: 1px solid var(--border); box-shadow: var(--shadow-md); max-width: 820px; margin: 0 auto;">
-      <h2 style="font-size: 2.2rem; font-weight: 800; margin-bottom: 12px;">Start Your Natural Glow Transformation</h2>
-      <p style="color: var(--text-muted); font-size: 1.1rem; margin-bottom: 28px; max-width: 540px; margin-left: auto; margin-right: auto;">
+  <section class="container bottom-cta-section">
+    <div class="bottom-cta-card">
+      <h2>Start Your Natural Glow Transformation</h2>
+      <p>
         Join thousands of users sculpting their jawline and rejuvenating their skin naturally with GlowFit.
       </p>
-      <a href="https://play.google.com/store/apps/details?id=com.glowfit.faceyoga" target="_blank" rel="noopener" class="btn-primary" style="padding: 16px 36px; font-size: 1.1rem;">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+      <a href="https://play.google.com/store/apps/details?id=com.glowfit.faceyoga" target="_blank" rel="noopener" class="btn-primary btn-hero">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
           <path d="M3.609 1.814L13.793 12 3.61 22.186c-.19.19-.36.19-.51 0-.15-.19-.22-.44-.22-.76V2.576c0-.32.07-.57.22-.76.15-.19.32-.19.51 0zM15.207 13.414l2.586 2.586-11.4 6.57 8.814-9.156zm0-2.828L6.393 1.43l11.4 6.57-2.586 2.586zm1.414 1.414l3.18-1.834c.59-.34.89-.78.89-1.32s-.3-.98-.89-1.32L16.621 12z"/>
         </svg>
         Download Free on Google Play
@@ -326,6 +344,19 @@
     </div>
   </footer>
 
+  <script>
+    function toggleMobileMenu() {
+      const drawer = document.getElementById('mobile-drawer');
+      const btn = document.querySelector('.menu-toggle');
+      const isOpen = drawer.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    }
+    function closeMobileMenu() {
+      const drawer = document.getElementById('mobile-drawer');
+      const btn = document.querySelector('.menu-toggle');
+      drawer.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+    }
+  </script>
 </body>
 </html>
-
